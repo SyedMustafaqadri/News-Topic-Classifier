@@ -1,0 +1,4 @@
+ag_news_model/*.pt filter=lfs diff=lfs merge=lfs -text
+ag_news_model/*.pth filter=lfs diff=lfs merge=lfs -text
+ag_news_model/*.safetensors filter=lfs diff=lfs merge=lfs -text
+ag_news_model/*.bin filter=lfs diff=lfs merge=lfs -text
